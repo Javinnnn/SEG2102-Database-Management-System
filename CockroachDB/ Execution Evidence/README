@@ -3,6 +3,6 @@ CockroachDB Dataset Execution Evidence
 This screenshot shows the successful execution of a SQL query in CockroachDB using DBeaver.
 It verifies the record counts of the original, small, medium, and large datasets across the Students, Courses, and Registrations tables.
 
-The query results confirm that the datasets were successfully imported into the `university_registration` database.
+The query results confirm that the datasets were successfully created in the `university_registration` database.
 The database contains 12 dataset tables, covering the three dataset sizes.
 This screenshot serves as evidence of dataset import and record count verification for the CockroachDB implementation.
