@@ -1,4 +1,4 @@
-### CockroachDB Dataset Execution Evidence
+CockroachDB Dataset Execution Evidence
 
 This screenshot shows the successful execution of a SQL query in CockroachDB using DBeaver.
 It verifies the record counts of the original, small, medium, and large datasets across the Students, Courses, and Registrations tables.
