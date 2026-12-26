@@ -1,0 +1,77 @@
+Benchmark Execution Evidence
+CockroachDB vs MongoDB
+
+1. Overview
+
+This folder contains the source code, execution evidence, benchmark results, and performance analysis for the comparison between CockroachDB and MongoDB.
+
+The benchmark evaluates both database management systems using five operations across three dataset categories: Small, Medium, and Large.
+
+The five tested operations are:
+
+- INSERT
+- SELECT
+- UPDATE
+- DELETE
+- JOIN_AGGREGATION
+
+2. Source Code
+
+The benchmark was implemented using Python.
+
+The main source code is:
+
+`benchmark.py`
+
+The program uses the following Python libraries:
+
+- `psycopg2` – to connect to CockroachDB.
+- `pymongo` – to connect to MongoDB.
+- `numpy` – to calculate the P95 latency.
+- `statistics` – to calculate average latency.
+
+The program connects to both databases, executes the benchmark operations, measures their execution time, calculates performance metrics, and saves the results into CockroachDB.
+
+3. Benchmark Configuration
+
+The benchmark uses the following configuration:
+
+| Configuration | Value |
+|---|---|
+| Databases | CockroachDB and MongoDB |
+| Dataset Categories | Small, Medium, Large |
+| Operations | 5 |
+| Repetitions | 3 |
+| Concurrency | 1 |
+| Benchmark Sessions | 3 recorded sessions in the analysis workbook |
+
+Each operation is measured to obtain its execution time. The program calculates:
+
+- Average Latency (ms)
+- P95 Latency (ms)
+- Throughput (operations per second)
+- Total Operations
+- Total Duration (ms)
+
+4. Benchmark Execution Process
+
+The benchmark execution follows these steps:
+
+1. Start the CockroachDB and MongoDB database services.
+2. Open the Python project containing `benchmark.py`.
+3. Run the Python benchmark program.
+4. Establish connections to CockroachDB and MongoDB.
+5. Execute INSERT, SELECT, UPDATE, DELETE, and JOIN_AGGREGATION operations.
+6. Repeat the benchmark for Small, Medium, and Large datasets.
+7. Calculate the performance metrics.
+8. Save the benchmark results into the CockroachDB table `public.benchmark_results`.
+
+5. Result Storage and Verification
+
+After the benchmark execution, the program saves the collected results into:
+
+`CockroachDB → public.benchmark_results`
+
+The saved results are retrieved using SQL queries in DBeaver.
+
+The SQL query groups the results by database name, dataset size, and operation. It calculates the total number of tests, average latency, average
