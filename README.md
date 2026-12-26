@@ -41,13 +41,13 @@ SEG2102-Database-Management-System/
 │
 ├── CockroachDB/
 │   ├── Data/
-│   ├── Implementation/
-│   ├── Validation/
+│   ├── Implemention_script/
+│   ├── Schema/
+│   ├── Validation_script/
 │   └── Execution Evidence/
 │
 ├── MongoDB/
-│   ├── Original/
-│   ├── Test/
+│   ├── Data/
 │   └── Execution Evidence/
 │
 ├── Benchmark Results/
@@ -55,9 +55,14 @@ SEG2102-Database-Management-System/
 │   ├── Execution Screenshots/
 │   ├── Database Results/
 │   ├── Performance Charts/
-│   ├── benchmark.py
+│   ├── CockroachDB_vs_MongoDB_Benchmark_Report.docx
 │   ├── Benchmark_Analysis_and_Charts.xlsx
 │   └── README.md
+│
+├── Original_dataset/
+│   ├── large_dataset/
+│   ├── medium_dataset/
+│   ├── small_dataset/
 │
 ├── ERD/
 │
