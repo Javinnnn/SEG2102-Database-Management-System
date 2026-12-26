@@ -1,0 +1,95 @@
+MongoDB Execution Evidence
+
+1. MongoDB Connection
+
+MongoDB Community Server was used for the database implementation.
+
+MongoDB Compass was opened and connected successfully to the local MongoDB server using:
+
+- Connection: `localhost:27017`
+- Tool: MongoDB Compass
+- DBMS: MongoDB
+
+The successful connection allowed the database and collections to be created and managed through MongoDB Compass.
+
+2. Original Database Creation and Data Import
+
+A database named `university_registration` was created in MongoDB Compass.
+
+Three original collections were created:
+
+- `students`
+- `courses`
+- `registrations`
+
+The original data files were imported into their corresponding collections.
+
+After importing, the Documents tab was checked to verify that the records were successfully inserted.
+
+Verification result:
+- `students`: 3 documents
+- `courses`: 3 documents
+- `registrations`: 3 documents
+
+MongoDB Compass displayed 1–3 of 3 for each collection, confirming that all three original documents were available.
+
+3. Test Database and Dataset Collections
+
+A separate database named `university_registration_test` was created for the dataset implementation.
+
+Nine collections were created to organise the Small, Medium, and Large datasets.
+
+ Small Dataset
+
+| Collection | Document Count |
+|---|---:|
+| small_students | 1,000 |
+| small_courses | 100 |
+| small_registrations | 5,000 |
+
+ Medium Dataset
+
+| Collection | Document Count |
+|---|---:|
+| medium_students | 5,000 |
+| medium_courses | 250 |
+| medium_registrations | 25,000 |
+
+Large Dataset
+
+| Collection | Document Count |
+|---|---:|
+| large_students | 10,000 |
+| large_courses | 500 |
+| large_registrations | 50,000 |
+
+The corresponding dataset files were imported into their respective collections through MongoDB Compass.
+
+4. Data Import Verification
+
+After importing the datasets, each collection was opened in MongoDB Compass.
+
+The document count displayed in the Documents tab was checked to confirm the imported records.
+
+For example:
+
+- `small_students` displayed 1–25 of 1,000.
+- `small_registrations` displayed 1–25 of 5,000.
+- `medium_registrations` displayed 1–25 of 25,000.
+- `large_registrations` displayed 1–25 of 50,000.
+
+The displayed total document count confirmed that the expected records were imported into the corresponding collections.
+
+5. Evidence Summary
+
+The screenshots in this folder provide evidence of:
+
+1. Successful MongoDB connection through MongoDB Compass.
+2. Creation of the original `university_registration` database.
+3. Creation of the original `students`, `courses`, and `registrations` collections.
+4. Import of the original data files.
+5. Creation of the `university_registration_test` database.
+6. Creation of Small, Medium, and Large dataset collections.
+7. Successful dataset imports and document count verification.
+
+These screenshots document the MongoDB database setup, data organisation, import process, and record-count verification for the University Course Registration System.
