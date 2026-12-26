@@ -20,6 +20,7 @@ The project uses the following database technologies:
 Three different dataset sizes are prepared for testing.
 
 | Dataset | Students | Courses | Registrations |
+|---|---:|---:|---:|
 | Original | 3 | 3 | 3 |
 | Small | 1,000 | 100 | 5,000 |
 | Medium | 5,000 | 250 | 25,000 |
@@ -41,11 +42,22 @@ SEG2102-Database-Management-System/
 ├── CockroachDB/
 │   ├── Data/
 │   ├── Implementation/
-│   └── Validation/
+│   ├── Validation/
+│   └── Execution Evidence/
 │
 ├── MongoDB/
 │   ├── Original/
 │   ├── Test/
+│   └── Execution Evidence/
+│
+├── Benchmark Results/
+│   ├── Source Code/
+│   ├── Execution Screenshots/
+│   ├── Database Results/
+│   ├── Performance Charts/
+│   ├── benchmark.py
+│   ├── Benchmark_Analysis_and_Charts.xlsx
+│   └── README.md
 │
 ├── ERD/
 │
@@ -60,6 +72,7 @@ The CockroachDB section contains:
 - SQL data files for Original, Small, Medium, and Large datasets.
 - Database implementation SQL scripts.
 - Data validation SQL scripts.
+- Execution Evidence showing database connection, table creation, SQL execution, and dataset record count verification.
 
 The database consists of 12 tables, including primary keys, foreign keys, and unique constraints.
 
@@ -69,6 +82,7 @@ The MongoDB section contains:
 
 - Original database backup.
 - Test database backup.
+- Execution Evidence showing database connection, database and collection creation, data import, and document count verification.
 
 The original and test databases are maintained separately.
 
@@ -81,7 +95,13 @@ The repository also includes:
 
 These documents describe the database structure and relationships within the University Course Registration System.
 
-## 8. Database Restoration
+## 8. Benchmark Results
+
+The Benchmark Results folder contains the Python benchmark source code, actual execution screenshots, SQL query results, performance charts, and Excel analysis.
+
+The benchmark compares CockroachDB and MongoDB using INSERT, SELECT, UPDATE, DELETE, and JOIN_AGGREGATION operations across Small, Medium, and Large datasets.
+
+## 9. Database Restoration
 
 ### CockroachDB
 
@@ -95,8 +115,8 @@ These documents describe the database structure and relationships within the Uni
 
 The original and test database backups are provided separately. They can be restored using MongoDB Database Tools (`mongorestore`).
 
-## 9. Project Purpose
+## 10. Project Purpose
 
-This repository provides the database design, implementation files, datasets, backup files, and supporting documentation for the SEG2102 Database Management Systems Final Assessment.
+This repository provides the database design, implementation files, datasets, backup files, execution evidence, benchmark results, and supporting documentation for the SEG2102 Database Management Systems Final Assessment.
 
-It also serves as a shared resource for database restoration, implementation, and subsequent performance testing.
+It also serves as a shared resource for database restoration, implementation, validation, and performance testing.
